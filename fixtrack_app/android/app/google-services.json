@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "5323552339",
+    "project_id": "my-fixtrack-checkin",
+    "storage_bucket": "my-fixtrack-checkin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5323552339:android:14f153373b37c86e7b78a6",
+        "android_client_info": {
+          "package_name": "com.example.fixtrack_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLS74u43TNym9RHbiiZAIHiCUAQRz6ueQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
